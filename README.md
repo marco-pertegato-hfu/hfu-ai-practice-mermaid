@@ -6,7 +6,7 @@ Hier findest du die Präsentation und die Aufgaben zum **zweiten Kursabend am 11
 
 | Nr. | Thema | Inhalt und Einstieg |
 | --- | --- | --- |
-| 0 | Präsentation | [Mermaid und technische Visualisierung (PDF)](0-mermaid/20261211_Mermaid_AI_Practice.pdf) – Folien zum Nachschlagen. |
+| 0 | Präsentation | [Mermaid und technische Visualisierung (PDF)](0-mermaid/20261211_Mermaid_AI_Practice.pdf) – Folien zum Nachschlagen. Die [Mermaid-Beispiele (Markdown)](0-mermaid/mermaid_beispiele_abend2.md) enthalten alle Diagramme aus dem Syntax-Teil zum Kopieren und Ausprobieren. |
 | 1 | [Übung 1: Passende Diagramme auswählen](1-diagramme/Uebung_1_Diagrammwahl_Gruppenarbeit.pdf) | Wählt einen Fall, bestimmt den passenden Diagrammtyp und vergleicht euren Entwurf mit dem Entwurf der KI. |
 | 2 | [Fallstudie: Bewässerung im Gartencenter](2-fall-gartencenter/05_Arbeitsauftrag_Mermaid.pdf) | Ergänze deine Dokumentation von Abend 1 mit Mermaid-Diagrammen und schreibe sie nach dem [Trockenheitsvorfall (PDF)](2-fall-gartencenter/06_Trockenheitsvorfall.pdf) fort. |
 
